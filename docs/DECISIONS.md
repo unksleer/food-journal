@@ -79,27 +79,7 @@
 - **Location in App Store Connect:** *Monetization → In-App Purchases → Fuel Tracker Pro Lifetime → Offer Codes → `Clinic and Community Free Pro`*
 - **Expiration:** May 22, 2027 (500 one-time codes generated; unused codes can be deactivated anytime in App Store Connect).
 - **Important:** Codes are completely private and are only redeemed when you personally share a link with someone (e.g., clinic nurses/counselors, friends, or community members who ask about your app).
-- **First 20 Direct 1-Tap Redemption Links:**
-  1. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=TPXHRANWKWP4LT6PME`
-  2. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=HF7KN8KXKJFX8HN43Y`
-  3. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=7A4LFKKN3W6EX4EAHK`
-  4. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=LMXFWEMRJXY7X3H7FF`
-  5. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=M3FYFR46T8EPKYFFH3`
-  6. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=PEYEWHPW3NLKEMWMK4`
-  7. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=AW3837E3KEHNLXYRNF`
-  8. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=NXTY6JY7JJ4T7RMJ7L`
-  9. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=W3N8XFEN6TLRLWXHPE`
-  10. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=M7J3YNH36FN7TLW3NR`
-  11. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=PR78J84H3MTJRMYETN`
-  12. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=HJHPWKP3MAFLEHH4HE`
-  13. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=H6MWA8HTKK7AKHLY6H`
-  14. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=RHA8PYAYFW73WWJNJH`
-  15. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=MRRR8TE8MYXTYTTJ66`
-  16. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=ERN4L3FXMMMMJJHEF7`
-  17. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=NRMHJPKNHKAHLTWEN3`
-  18. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=EEPKP8838Y78JWRTXM`
-  19. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=PLH68MTL4XP8888TML`
-  20. `https://apps.apple.com/redeem?ctx=offercodes&id=6762644133&code=A7RAMXEREWTTT3YF3M`
+- **Redemption links:** Not kept in this file, because this repository is public. Copy codes from App Store Connect when you need one. The 20 links that used to be listed here (removed 2026-12-30) are still in the git history, so treat them as exposed.
 
 ### C. Apple Search Ads (Pre-Built & Paused — $0.00 Spend)
 - **Account:** `Lee Unks` (Org ID: `25828540` — `https://app-ads.apple.com/cm/app/25828540/report`)
