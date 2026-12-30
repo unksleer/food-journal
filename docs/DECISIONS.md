@@ -25,7 +25,12 @@
      - `StoreKitPlugin.swift` checks `AppTransaction.shared.originalAppVersion < "1.2"` so anyone who bought the app when it was a $0.99 paid-upfront download (`1.0` or `1.1.x`) is automatically unlocked for **Fuel Tracker Pro Lifetime** at no cost.
      - `src/App.tsx` also grandfathers any existing installation that already has logged days in `localStorage`.
 
-3. **External Volume (`dot_clean`) Rule:**
+3. **Developer Copies Are Unlocked (Dec 30, 2026):**
+   - Builds run from Xcode use the Debug configuration and the StoreKit sandbox, so a real Pro purchase or offer code never reaches them. `StoreKitPlugin.swift` returns "unlocked" under `#if DEBUG`.
+   - App Store and TestFlight builds are archived in Release and are not affected.
+   - To see the paywall from Xcode, add the launch argument `-ForcePaywall YES` to the scheme.
+
+4. **External Volume (`dot_clean`) Rule:**
    - Because `/Volumes/UnksData` creates macOS `._*` AppleDouble files, always run `dot_clean -m /Volumes/UnksData/Code/Apple/food-journal` before running `eslint` or `xcodebuild`.
 
 ---

@@ -22,6 +22,16 @@ public class StoreKitPlugin: CAPPlugin, CAPBridgedPlugin {
         var grandfathered = false
         var displayPrice = "$4.99"
 
+        #if DEBUG
+        // Copies run from Xcode (Debug configuration) are the developer's own, and they talk to
+        // the StoreKit sandbox, where real purchases and offer codes do not exist. Unlock them.
+        // App Store and TestFlight builds are archived in Release, so this never ships.
+        // To test the paywall from Xcode, add the launch argument: -ForcePaywall YES
+        if !UserDefaults.standard.bool(forKey: "ForcePaywall") {
+            return (true, false, displayPrice)
+        }
+        #endif
+
         if #available(iOS 15.0, *) {
             for await result in Transaction.currentEntitlements {
                 if case .verified(let tx) = result, tx.productID == proProductId, tx.revocationDate == nil {
